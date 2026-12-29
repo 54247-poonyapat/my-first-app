@@ -99,6 +99,37 @@ div.stButton > button:hover {
 }
 div.stButton > button[kind="primary"] { background: #287c70; }
 div.stButton > button[kind="primary"]:hover { background: #1d655b; }
+
+/* ปรับแถบเมนูแท็บให้เป็นสีพาสเทลและตัวอักษรไม่เข้มเกินไป */
+[data-baseweb="tab-list"] {
+    background: #eaf3ef;
+    border-radius: 14px;
+    padding: 6px;
+    gap: 6px;
+}
+[data-baseweb="tab"] {
+    background: #f4f8f6;
+    border-radius: 10px;
+    padding: 10px 16px;
+    color: #58736b !important;
+    border: 1px solid transparent;
+}
+[data-baseweb="tab"] p {
+    color: #58736b !important;
+    font-weight: 500 !important;
+}
+[data-baseweb="tab"][aria-selected="true"] {
+    background: #cfe8df !important;
+    border: 1px solid #b9d9ce !important;
+}
+[data-baseweb="tab"][aria-selected="true"] p {
+    color: #315f53 !important;
+    font-weight: 600 !important;
+}
+[data-baseweb="tab"]:hover {
+    background: #dfefe8 !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
