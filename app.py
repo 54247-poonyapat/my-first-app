@@ -130,6 +130,41 @@ div.stButton > button[kind="primary"]:hover { background: #1d655b; }
     background: #dfefe8 !important;
 }
 
+
+/* ปรับแถบด้านซ้าย (Sidebar) ที่วงไว้ ให้เป็นโทนสว่างและอ่านข้อความได้ชัด */
+[data-testid="stSidebar"] {
+    background: #eaf4f0 !important;
+    border-right: 1px solid #d5e6df !important;
+}
+[data-testid="stSidebar"] > div:first-child {
+    background: #eaf4f0 !important;
+}
+[data-testid="stSidebar"] * {
+    color: #42665d !important;
+}
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3,
+[data-testid="stSidebar"] strong {
+    color: #31584f !important;
+}
+[data-testid="stSidebar"] input,
+[data-testid="stSidebar"] textarea,
+[data-testid="stSidebar"] [data-baseweb="input"] > div {
+    background: #ffffff !important;
+    color: #29483f !important;
+    border-color: #c9ddd5 !important;
+}
+[data-testid="stSidebar"] input::placeholder {
+    color: #879c94 !important;
+}
+[data-testid="stSidebar"] button {
+    color: #ffffff !important;
+}
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
+    color: #42665d !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
